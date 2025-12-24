@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framed Animation Grid</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+	
+</head>
+<body>
+
+    <div class="block1-container">
+        <div class="drip-container">
+            <div class="drip-frame df1"></div>
+            <div class="drip-frame df2"></div>
+            <div class="drip-frame df3"></div>
+        </div>
+<div class="hoof-container">
+    <img src="Images/Копытце 1.png" class="hoof move-right h1" alt="hoof 1">
+    <img src="Images/Копытце 2.png" class="hoof move-right h2" alt="hoof 2">
+    <img src="Images/Копытце 3.png" class="hoof move-right h3" alt="hoof 3">
+    <img src="Images/Копытце 4.png" class="hoof move-right h4" alt="hoof 4">
+
+    <img src="Images/Копытце 5.png" class="hoof move-left h5" alt="hoof 5">
+    <img src="Images/Копытце 6.png" class="hoof move-left h6" alt="hoof 6">
+    <img src="Images/Копытце 7.png" class="hoof move-left h7" alt="hoof 7">
+    
+    <img src="Images/Копытце 1.png" class="hoof move-left h8" alt="hoof 8">
+</div>
+        <div class="text-overlay">
+            <span>N</span><span class="letter-target">T</span><span>R</span><span class="letter-target">U</span><span>F</span><span class="letter-target">F</span>
+        </div>
+    </div>
+
+    <div class="block2-container">
+        <div class="marquee-row">
+            <div class="marquee-track-right">
+                <span class="marquee-text">ищу трюфели ищу трюфели ищу трюфели ищу трюфели</span>
+                <span class="marquee-text">ищу трюфели ищу трюфели ищу трюфели ищу трюфели</span>
+                <span class="marquee-text">ищу трюфели ищу трюфели ищу трюфели ищу трюфели</span>
+                <span class="marquee-text">ищу трюфели ищу трюфели ищу трюфели ищу трюфели</span>
+            </div>
+        </div>
+        <div class="marquee-row">
+            <div class="marquee-track-left" style="animation-duration: 25s;"> 
+                <span class="marquee-text">не ищу смысла не ищу смысла не ищу смысла</span>
+                <span class="marquee-text">не ищу смысла не ищу смысла не ищу смысла</span>
+                <span class="marquee-text">не ищу смысла не ищу смысла не ищу смысла</span>
+                <span class="marquee-text">не ищу смысла не ищу смысла не ищу смысла</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="middle-row-container">
+        <div class="block3-container" id="coin-container"></div>
+        <div class="block4-container">
+            <div class="disappearing-elements-wrapper">
+                <img src="Images/Элемент 1.png" class="vanish-item" alt="Element 1">
+                <img src="Images/Элемент 2.png" class="vanish-item" alt="Element 2">
+                <img src="Images/Элемент 3.png" class="vanish-item" alt="Element 3">
+                <img src="Images/Элемент 4.png" class="vanish-item" alt="Element 4">
+                <img src="Images/Элемент 5.png" class="vanish-item" alt="Element 5">
+            </div>
+        </div>
+    </div>
+
+    <div class="block5-container" id="parallax-container">
+        <img src="Images/F.png"   class="parallax-letter pos-f"  data-depth="0.2">
+        <img src="Images/F-1.png" class="parallax-letter pos-f1" data-depth="0.5">
+        <img src="Images/F-2.png" class="parallax-letter pos-f2" data-depth="0.1">
+        <img src="Images/F-3.png" class="parallax-letter pos-f3" data-depth="0.8">
+        <img src="Images/F-4.png" class="parallax-letter pos-f4" data-depth="0.3">
+        <img src="Images/F-5.png" class="parallax-letter pos-f5" data-depth="0.6">
+        <img src="Images/N.png"   class="parallax-letter pos-n"  data-depth="0.4">
+        <img src="Images/N-1.png" class="parallax-letter pos-n1" data-depth="0.7">
+        <img src="Images/N-2.png" class="parallax-letter pos-n2" data-depth="0.2">
+        <img src="Images/R.png"   class="parallax-letter pos-r"  data-depth="0.6">
+        <img src="Images/R-1.png" class="parallax-letter pos-r1" data-depth="0.3">
+        <img src="Images/R-2.png" class="parallax-letter pos-r2" data-depth="0.8">
+        <img src="Images/U.png"   class="parallax-letter pos-u"  data-depth="0.5">
+        <img src="Images/U-1.png" class="parallax-letter pos-u1" data-depth="0.2">
+        <img src="Images/U-2.png" class="parallax-letter pos-u2" data-depth="0.7">
+        <img src="Images/T.png"   class="parallax-letter pos-t"  data-depth="0.1">
+        <img src="Images/T-1.png" class="parallax-letter pos-t1" data-depth="0.4">
+        <img src="Images/T-2.png" class="parallax-letter pos-t2" data-depth="0.9">
+    </div>
+
+    <div class="bottom-row-container">
+        <div class="block6-container">
+            <img id="block6-img" src="Images/Group 47.png" class="block6-img" alt="Block 6 Animation">
+        </div>
+        <div class="block7-container">
+            <img src="Images/vector.png" class="block7-img img-base-state" alt="Block 7 Base">
+            <img src="Images/Rectangle.png" class="block7-img img-hover-state" alt="Block 7 Hover">
+        </div>
+	<div class="block8-container">
+  <object class="waves-svg" type="image/svg+xml" data="Images/waves.svg"></object>
+</div>
+
+
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Block 3 Coins
+            const coinContainer = document.getElementById('coin-container');
+            const coinImages = [
+                'Images/Subtract.png', 'Images/Subtract-1.png', 'Images/Subtract-2.png', 'Images/Subtract-3.png', 
+                'Images/Subtract-4.png', 'Images/Subtract-5.png', 'Images/Subtract-6.png', 'Images/Subtract-7.png', 'Images/Subtract-8.png'
+            ];
+function spawnCoin() {
+  const coin = document.createElement('img');
+  coin.classList.add('falling-coin');
+  coin.src = coinImages[Math.floor(Math.random() * coinImages.length)];
+
+  coin.style.left = Math.random() * 90 + '%';
+  coin.style.animationDuration = (Math.random() * 3 + 3) + 's';
+
+  // scale via CSS var (no transform fight)
+  const s = (Math.random() * 0.4 + 0.8).toFixed(2);
+  coin.style.setProperty('--coin-scale', s);
+
+  // fall distance = container height + extra (so it exits fully)
+  const fall = coinContainer.clientHeight + 120;
+  coin.style.setProperty('--fall-distance', fall + 'px');
+
+  coinContainer.appendChild(coin);
+  coin.addEventListener('animationend', () => coin.remove());
+}
+
+            setInterval(spawnCoin, 400); spawnCoin(); spawnCoin();
+
+            // Block 5 Parallax
+            const parallaxContainer = document.getElementById('parallax-container');
+            const letters = document.querySelectorAll('.parallax-letter');
+            parallaxContainer.addEventListener('mousemove', (e) => {
+                const rect = parallaxContainer.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;
+                const mouseY = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const percentX = (mouseX - centerX) / centerX;
+                const percentY = (mouseY - centerY) / centerY;
+                letters.forEach(letter => {
+                    const depth = letter.getAttribute('data-depth');
+                    const moveX = percentX * depth * 30; 
+                    const moveY = percentY * depth * 30;
+                    letter.style.transform = `translate(${moveX}px, ${moveY}px)`;
+                });
+            });
+            parallaxContainer.addEventListener('mouseleave', () => {
+                letters.forEach(letter => {
+                    letter.style.transform = 'translate(0px, 0px)';
+                });
+            });
+
+            // Block 6 Loop
+            const block6Img = document.getElementById('block6-img');
+            const block6Frames = ['Images/Group 47.png', 'Images/Group 48.png'];
+            let b6Index = 0;
+            setInterval(() => {
+                b6Index = (b6Index + 1) % block6Frames.length;
+                block6Img.src = block6Frames[b6Index];
+            }, 2000);
+        });
+    </script>
+
+</body>
+</html>
